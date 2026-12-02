@@ -40,6 +40,7 @@ battery all {
     status_chr = "⚡"
     status_bat = "🔋"
     status_full = "✅"
+    status_idle = "⏸️"
 }
 
 disk "/" {
